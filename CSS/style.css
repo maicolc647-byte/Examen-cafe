@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000000;
+background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(228, 164, 82, 1) 35%, rgba(0, 0, 0, 1) 100%);
+  color: #fff;
+  padding: 10px 40px;
+}
+
+.nombre {
+  flex: 1;
+  text-align: left;
+  font-size: 1.8em;
+}
+
+.logo {
+  flex: 1;
+  max-width: 120px;
+  margin: 0 auto;
+}
+
+.nav {
+  flex: 1;
+  display: flex;
+  justify-content: space-around;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  background: url('cafeteria.jpg') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #000000;
+  text-align: center;
+  }
+  .titulo {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+  }
+
+
+.cta {
+  background-color: #ff9800;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.cta:hover {
+  transform: scale(1.1);
+}
+
+/* SECCIÓN PRODUCTOS */
+.productos {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 40px;
+  background: #000000;
+background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(228, 164, 82, 1) 35%, rgba(0, 0, 0, 1) 100%);
+}
+
+.tarjeta {
+ background: #000000;
+ background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(228, 164, 82, 1) 35%, rgba(0, 0, 0, 1) 100%);
+  flex-direction: row;
+  justify-content: space-between;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 220px;
+  text-align: center;
+  margin: 20px;
+  transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+  transform: scale(1.05);
+}
+
+.tarjeta img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+}
+
+.tarjeta button {
+  background-color: #795548;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* SECCIÓN LOGOS */
+.logos {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px;
+  background: linear-gradient(90deg, #d7ccc8, #a1887f);
+}
+
+.logos img {
+  width: 80px;
+  transition: transform 0.3s ease;
+}
+
+.logos img:hover {
+  transform: scale(1.2);
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #3e2723;
+  color: #fff;
+}
